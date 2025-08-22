@@ -1,0 +1,371 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "view": "View",
+    "add": "Add",
+    "remove": "Remove",
+    "close": "Close",
+    "open": "Open",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "none": "None",
+    "select": "Select",
+    "choose": "Choose",
+    "upload": "Upload",
+    "download": "Download",
+    "export": "Export",
+    "import": "Import",
+    "refresh": "Refresh",
+    "reload": "Reload",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register",
+    "welcome": "Welcome",
+    "hello": "Hello",
+    "goodbye": "Goodbye",
+    "thankYou": "Thank you",
+    "please": "Please",
+    "sorry": "Sorry",
+    "help": "Help",
+    "support": "Support",
+    "contact": "Contact",
+    "about": "About",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "faq": "FAQ"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "services": "Services",
+    "bookings": "Bookings",
+    "profile": "Profile",
+    "admin": "Admin",
+    "vendor": "Vendor",
+    "customer": "Customer"
+  },
+  "auth": {
+    "loginTitle": "Login to your account",
+    "registerTitle": "Create a new account",
+    "email": "Email address",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "name": "Full name",
+    "phone": "Phone number",
+    "role": "Role",
+    "customer": "Customer",
+    "vendor": "Vendor",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset password",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "resetButton": "Reset",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "logoutConfirm": "Are you sure you want to logout?",
+    "passwordRequirements": "Password must be at least 8 characters",
+    "emailRequired": "Email is required",
+    "passwordRequired": "Password is required",
+    "nameRequired": "Name is required",
+    "roleRequired": "Role is required"
+  },
+  "home": {
+    "heroTitle": "Beauty at Home",
+    "heroSubtitle": "Discover the best beauty services delivered to your doorstep",
+    "heroCTA": "Book Now",
+    "searchPlaceholder": "Search for a service or location...",
+    "searchButton": "Search",
+    "categories": {
+      "title": "Our Service Categories",
+      "hair": "Hair",
+      "makeup": "Makeup",
+      "face": "Face Care"
+    },
+    "features": {
+      "title": "Why choose HOME BONZENGA?",
+      "convenience": "Home convenience",
+      "quality": "Professional quality",
+      "safety": "Guaranteed safety",
+      "flexibility": "Flexible scheduling"
+    },
+    "testimonials": {
+      "title": "What our clients say",
+      "subtitle": "Discover reviews from our satisfied clients"
+    }
+  },
+  "customer": {
+    "dashboard": {
+      "title": "Dashboard",
+      "nextBooking": "Next booking",
+      "quickBook": "Quick book",
+      "recentBookings": "Recent bookings",
+      "noBookings": "No bookings at the moment",
+      "bookNow": "Book now"
+    },
+    "browse": {
+      "title": "Browse services",
+      "filters": {
+        "category": "Category",
+        "price": "Price",
+        "rating": "Rating",
+        "distance": "Distance"
+      },
+      "sortBy": "Sort by",
+      "priceLowToHigh": "Price: Low to High",
+      "priceHighToLow": "Price: High to Low",
+      "rating": "Rating",
+      "distance": "Distance"
+    },
+    "shops": {
+      "title": "Nearby salons",
+      "nearby": "Nearby salons",
+      "distance": "{{distance}} km",
+      "rating": "{{rating}}/5",
+      "status": "Status",
+      "workingHours": "Working hours",
+      "services": "Services",
+      "viewDetails": "View details"
+    },
+    "booking": {
+      "title": "Book a service",
+      "steps": {
+        "service": "Select service",
+        "stylist": "Choose stylist",
+        "datetime": "Date & time",
+        "extras": "Add-ons",
+        "address": "Address",
+        "review": "Review",
+        "payment": "Payment"
+      },
+      "selectService": "Select a service",
+      "selectStylist": "Choose a stylist (optional)",
+      "selectDateTime": "Choose date and time",
+      "selectExtras": "Select add-ons",
+      "enterAddress": "Enter address",
+      "reviewBooking": "Review booking",
+      "payment": "Secure payment",
+      "totalAmount": "Total amount",
+      "basePrice": "Base price",
+      "extras": "Add-ons",
+      "commission": "Commission",
+      "confirmBooking": "Confirm booking"
+    },
+    "bookings": {
+      "title": "My bookings",
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "status": {
+        "pending": "Pending",
+        "accepted": "Accepted",
+        "rejected": "Rejected",
+        "ongoing": "Ongoing",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      },
+      "actions": {
+        "cancel": "Cancel",
+        "reschedule": "Reschedule",
+        "view": "View",
+        "review": "Review"
+      }
+    },
+    "track": {
+      "title": "Track my booking",
+      "status": "Status",
+      "estimatedTime": "Estimated time",
+      "stylist": "Stylist",
+      "contact": "Contact",
+      "notes": "Notes"
+    },
+    "reviews": {
+      "title": "Review service",
+      "rating": "Rating",
+      "comment": "Comment",
+      "submitReview": "Submit review",
+      "ratingRequired": "Rating is required",
+      "commentRequired": "Comment is required"
+    }
+  },
+  "vendor": {
+    "dashboard": {
+      "title": "Vendor Dashboard",
+      "todayAppointments": "Today's appointments",
+      "earnings": "Earnings",
+      "notifications": "Notifications",
+      "pendingBookings": "Pending bookings",
+      "totalEarnings": "Total earnings",
+      "monthlyEarnings": "Monthly earnings"
+    },
+    "services": {
+      "title": "Manage my services",
+      "addService": "Add service",
+      "editService": "Edit service",
+      "serviceName": "Service name",
+      "description": "Description",
+      "category": "Category",
+      "basePrice": "Base price",
+      "duration": "Duration (minutes)",
+      "addons": "Add-ons",
+      "addAddon": "Add add-on",
+      "addonName": "Add-on name",
+      "addonPrice": "Add-on price"
+    },
+    "products": {
+      "title": "Manage my products",
+      "addProduct": "Add product",
+      "editProduct": "Edit product",
+      "productName": "Product name",
+      "description": "Description",
+      "price": "Price",
+      "stock": "Stock",
+      "approved": "Approved"
+    },
+    "availability": {
+      "title": "Manage availability",
+      "workingHours": "Working hours",
+      "blockDates": "Block dates",
+      "setHours": "Set hours",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "startTime": "Start time",
+      "endTime": "End time"
+    },
+    "bookings": {
+      "title": "Manage bookings",
+      "accept": "Accept",
+      "decline": "Decline",
+      "updateStatus": "Update status",
+      "addNotes": "Add notes",
+      "customerInfo": "Customer info",
+      "serviceDetails": "Service details",
+      "totalAmount": "Total amount"
+    },
+    "earnings": {
+      "title": "My earnings",
+      "gross": "Gross",
+      "commission": "Commission",
+      "net": "Net",
+      "period": "Period",
+      "exportCSV": "Export CSV",
+      "totalEarnings": "Total earnings",
+      "platformCommission": "Platform commission"
+    },
+    "reviews": {
+      "title": "Customer reviews",
+      "averageRating": "Average rating",
+      "totalReviews": "Total reviews",
+      "reply": "Reply",
+      "noReviews": "No reviews yet"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "totalVendors": "Total vendors",
+      "totalCustomers": "Total customers",
+      "totalBookings": "Total bookings",
+      "totalRevenue": "Total revenue",
+      "pendingVendors": "Pending vendors",
+      "recentActivity": "Recent activity"
+    },
+    "vendors": {
+      "title": "Manage vendors",
+      "approve": "Approve",
+      "reject": "Reject",
+      "suspend": "Suspend",
+      "status": "Status",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "suspended": "Suspended"
+    },
+    "customers": {
+      "title": "Manage customers",
+      "totalCustomers": "Total customers",
+      "activeCustomers": "Active customers",
+      "newCustomers": "New customers"
+    },
+    "categories": {
+      "title": "Manage categories",
+      "addCategory": "Add category",
+      "editCategory": "Edit category",
+      "categoryName": "Category name",
+      "description": "Description"
+    },
+    "bookings": {
+      "title": "All bookings",
+      "viewAll": "View all",
+      "overrideStatus": "Override status",
+      "disputeFlag": "Flag as dispute"
+    },
+    "payments": {
+      "title": "Manage payments",
+      "transactions": "Transactions",
+      "refunds": "Refunds",
+      "payoutLedger": "Payout ledger"
+    },
+    "commission": {
+      "title": "Manage commissions",
+      "globalRate": "Global rate",
+      "vendorOverride": "Vendor override",
+      "setRate": "Set rate"
+    },
+    "content": {
+      "title": "Manage content",
+      "banners": "Banners",
+      "homepageSections": "Homepage sections",
+      "editContent": "Edit content"
+    },
+    "reports": {
+      "title": "Reports & analytics",
+      "revenueByPeriod": "Revenue by period",
+      "revenueByVendor": "Revenue by vendor",
+      "revenueByCategory": "Revenue by category",
+      "exportCSV": "Export CSV"
+    }
+  },
+  "errors": {
+    "general": "An error occurred",
+    "network": "Network error",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Access forbidden",
+    "notFound": "Not found",
+    "validation": "Validation error",
+    "server": "Server error",
+    "timeout": "Request timeout"
+  },
+  "success": {
+    "bookingCreated": "Booking created successfully",
+    "bookingUpdated": "Booking updated successfully",
+    "bookingCancelled": "Booking cancelled successfully",
+    "paymentSuccessful": "Payment successful",
+    "profileUpdated": "Profile updated successfully",
+    "serviceAdded": "Service added successfully",
+    "serviceUpdated": "Service updated successfully",
+    "serviceDeleted": "Service deleted successfully"
+  }
+}

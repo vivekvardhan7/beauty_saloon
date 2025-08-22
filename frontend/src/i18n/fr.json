@@ -1,0 +1,371 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Soumettre",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "view": "Voir",
+    "add": "Ajouter",
+    "remove": "Retirer",
+    "close": "Fermer",
+    "open": "Ouvrir",
+    "yes": "Oui",
+    "no": "Non",
+    "all": "Tous",
+    "none": "Aucun",
+    "select": "Sélectionner",
+    "choose": "Choisir",
+    "upload": "Télécharger",
+    "download": "Télécharger",
+    "export": "Exporter",
+    "import": "Importer",
+    "refresh": "Actualiser",
+    "reload": "Recharger",
+    "settings": "Paramètres",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "welcome": "Bienvenue",
+    "hello": "Bonjour",
+    "goodbye": "Au revoir",
+    "thankYou": "Merci",
+    "please": "S'il vous plaît",
+    "sorry": "Désolé",
+    "help": "Aide",
+    "support": "Support",
+    "contact": "Contact",
+    "about": "À propos",
+    "terms": "Conditions",
+    "privacy": "Confidentialité",
+    "faq": "FAQ"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "services": "Services",
+    "bookings": "Réservations",
+    "profile": "Profil",
+    "admin": "Administration",
+    "vendor": "Vendeur",
+    "customer": "Client"
+  },
+  "auth": {
+    "loginTitle": "Connexion à votre compte",
+    "registerTitle": "Créer un nouveau compte",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "name": "Nom complet",
+    "phone": "Téléphone",
+    "role": "Rôle",
+    "customer": "Client",
+    "vendor": "Vendeur",
+    "forgotPassword": "Mot de passe oublié ?",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "loginButton": "Se connecter",
+    "registerButton": "S'inscrire",
+    "resetButton": "Réinitialiser",
+    "noAccount": "Pas de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "signUp": "S'inscrire",
+    "signIn": "Se connecter",
+    "logoutConfirm": "Êtes-vous sûr de vouloir vous déconnecter ?",
+    "passwordRequirements": "Le mot de passe doit contenir au moins 8 caractères",
+    "emailRequired": "L'adresse e-mail est requise",
+    "passwordRequired": "Le mot de passe est requis",
+    "nameRequired": "Le nom est requis",
+    "roleRequired": "Le rôle est requis"
+  },
+  "home": {
+    "heroTitle": "Beauté à domicile",
+    "heroSubtitle": "Découvrez les meilleurs services de beauté livrés chez vous",
+    "heroCTA": "Réserver maintenant",
+    "searchPlaceholder": "Rechercher un service ou une localisation...",
+    "searchButton": "Rechercher",
+    "categories": {
+      "title": "Nos catégories de services",
+      "hair": "Coiffure",
+      "makeup": "Maquillage",
+      "face": "Soins du visage"
+    },
+    "features": {
+      "title": "Pourquoi choisir HOME BONZENGA ?",
+      "convenience": "Confort à domicile",
+      "quality": "Qualité professionnelle",
+      "safety": "Sécurité garantie",
+      "flexibility": "Flexibilité des horaires"
+    },
+    "testimonials": {
+      "title": "Ce que disent nos clients",
+      "subtitle": "Découvrez les avis de nos clients satisfaits"
+    }
+  },
+  "customer": {
+    "dashboard": {
+      "title": "Tableau de bord",
+      "nextBooking": "Prochaine réservation",
+      "quickBook": "Réserver rapidement",
+      "recentBookings": "Réservations récentes",
+      "noBookings": "Aucune réservation pour le moment",
+      "bookNow": "Réserver maintenant"
+    },
+    "browse": {
+      "title": "Parcourir les services",
+      "filters": {
+        "category": "Catégorie",
+        "price": "Prix",
+        "rating": "Note",
+        "distance": "Distance"
+      },
+      "sortBy": "Trier par",
+      "priceLowToHigh": "Prix croissant",
+      "priceHighToLow": "Prix décroissant",
+      "rating": "Note",
+      "distance": "Distance"
+    },
+    "shops": {
+      "title": "Salons à proximité",
+      "nearby": "Salons à proximité",
+      "distance": "{{distance}} km",
+      "rating": "{{rating}}/5",
+      "status": "Statut",
+      "workingHours": "Heures d'ouverture",
+      "services": "Services",
+      "viewDetails": "Voir les détails"
+    },
+    "booking": {
+      "title": "Réserver un service",
+      "steps": {
+        "service": "Sélectionner le service",
+        "stylist": "Choisir le styliste",
+        "datetime": "Date et heure",
+        "extras": "Options supplémentaires",
+        "address": "Adresse",
+        "review": "Révision",
+        "payment": "Paiement"
+      },
+      "selectService": "Sélectionner un service",
+      "selectStylist": "Choisir un styliste (optionnel)",
+      "selectDateTime": "Choisir la date et l'heure",
+      "selectExtras": "Sélectionner les options supplémentaires",
+      "enterAddress": "Saisir l'adresse",
+      "reviewBooking": "Réviser la réservation",
+      "payment": "Paiement sécurisé",
+      "totalAmount": "Montant total",
+      "basePrice": "Prix de base",
+      "extras": "Options supplémentaires",
+      "commission": "Commission",
+      "confirmBooking": "Confirmer la réservation"
+    },
+    "bookings": {
+      "title": "Mes réservations",
+      "upcoming": "À venir",
+      "past": "Passées",
+      "status": {
+        "pending": "En attente",
+        "accepted": "Acceptée",
+        "rejected": "Refusée",
+        "ongoing": "En cours",
+        "completed": "Terminée",
+        "cancelled": "Annulée"
+      },
+      "actions": {
+        "cancel": "Annuler",
+        "reschedule": "Reprogrammer",
+        "view": "Voir",
+        "review": "Évaluer"
+      }
+    },
+    "track": {
+      "title": "Suivre ma réservation",
+      "status": "Statut",
+      "estimatedTime": "Heure estimée",
+      "stylist": "Styliste",
+      "contact": "Contact",
+      "notes": "Notes"
+    },
+    "reviews": {
+      "title": "Évaluer le service",
+      "rating": "Note",
+      "comment": "Commentaire",
+      "submitReview": "Soumettre l'évaluation",
+      "ratingRequired": "La note est requise",
+      "commentRequired": "Le commentaire est requis"
+    }
+  },
+  "vendor": {
+    "dashboard": {
+      "title": "Tableau de bord du vendeur",
+      "todayAppointments": "Rendez-vous d'aujourd'hui",
+      "earnings": "Revenus",
+      "notifications": "Notifications",
+      "pendingBookings": "Réservations en attente",
+      "totalEarnings": "Revenus totaux",
+      "monthlyEarnings": "Revenus mensuels"
+    },
+    "services": {
+      "title": "Gérer mes services",
+      "addService": "Ajouter un service",
+      "editService": "Modifier le service",
+      "serviceName": "Nom du service",
+      "description": "Description",
+      "category": "Catégorie",
+      "basePrice": "Prix de base",
+      "duration": "Durée (minutes)",
+      "addons": "Options supplémentaires",
+      "addAddon": "Ajouter une option",
+      "addonName": "Nom de l'option",
+      "addonPrice": "Prix de l'option"
+    },
+    "products": {
+      "title": "Gérer mes produits",
+      "addProduct": "Ajouter un produit",
+      "editProduct": "Modifier le produit",
+      "productName": "Nom du produit",
+      "description": "Description",
+      "price": "Prix",
+      "stock": "Stock",
+      "approved": "Approuvé"
+    },
+    "availability": {
+      "title": "Gérer ma disponibilité",
+      "workingHours": "Heures de travail",
+      "blockDates": "Bloquer des dates",
+      "setHours": "Définir les heures",
+      "monday": "Lundi",
+      "tuesday": "Mardi",
+      "wednesday": "Mercredi",
+      "thursday": "Jeudi",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche",
+      "startTime": "Heure de début",
+      "endTime": "Heure de fin"
+    },
+    "bookings": {
+      "title": "Gérer les réservations",
+      "accept": "Accepter",
+      "decline": "Refuser",
+      "updateStatus": "Mettre à jour le statut",
+      "addNotes": "Ajouter des notes",
+      "customerInfo": "Informations client",
+      "serviceDetails": "Détails du service",
+      "totalAmount": "Montant total"
+    },
+    "earnings": {
+      "title": "Mes revenus",
+      "gross": "Brut",
+      "commission": "Commission",
+      "net": "Net",
+      "period": "Période",
+      "exportCSV": "Exporter en CSV",
+      "totalEarnings": "Revenus totaux",
+      "platformCommission": "Commission plateforme"
+    },
+    "reviews": {
+      "title": "Avis des clients",
+      "averageRating": "Note moyenne",
+      "totalReviews": "Total des avis",
+      "reply": "Répondre",
+      "noReviews": "Aucun avis pour le moment"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Tableau de bord administrateur",
+      "totalVendors": "Total des vendeurs",
+      "totalCustomers": "Total des clients",
+      "totalBookings": "Total des réservations",
+      "totalRevenue": "Revenus totaux",
+      "pendingVendors": "Vendeurs en attente",
+      "recentActivity": "Activité récente"
+    },
+    "vendors": {
+      "title": "Gérer les vendeurs",
+      "approve": "Approuver",
+      "reject": "Refuser",
+      "suspend": "Suspendre",
+      "status": "Statut",
+      "pending": "En attente",
+      "approved": "Approuvé",
+      "rejected": "Refusé",
+      "suspended": "Suspendu"
+    },
+    "customers": {
+      "title": "Gérer les clients",
+      "totalCustomers": "Total des clients",
+      "activeCustomers": "Clients actifs",
+      "newCustomers": "Nouveaux clients"
+    },
+    "categories": {
+      "title": "Gérer les catégories",
+      "addCategory": "Ajouter une catégorie",
+      "editCategory": "Modifier la catégorie",
+      "categoryName": "Nom de la catégorie",
+      "description": "Description"
+    },
+    "bookings": {
+      "title": "Toutes les réservations",
+      "viewAll": "Voir toutes",
+      "overrideStatus": "Remplacer le statut",
+      "disputeFlag": "Marquer comme litige"
+    },
+    "payments": {
+      "title": "Gérer les paiements",
+      "transactions": "Transactions",
+      "refunds": "Remboursements",
+      "payoutLedger": "Registre des paiements"
+    },
+    "commission": {
+      "title": "Gérer les commissions",
+      "globalRate": "Taux global",
+      "vendorOverride": "Remplacement par vendeur",
+      "setRate": "Définir le taux"
+    },
+    "content": {
+      "title": "Gérer le contenu",
+      "banners": "Bannières",
+      "homepageSections": "Sections de la page d'accueil",
+      "editContent": "Modifier le contenu"
+    },
+    "reports": {
+      "title": "Rapports et analyses",
+      "revenueByPeriod": "Revenus par période",
+      "revenueByVendor": "Revenus par vendeur",
+      "revenueByCategory": "Revenus par catégorie",
+      "exportCSV": "Exporter en CSV"
+    }
+  },
+  "errors": {
+    "general": "Une erreur s'est produite",
+    "network": "Erreur de réseau",
+    "unauthorized": "Non autorisé",
+    "forbidden": "Accès interdit",
+    "notFound": "Non trouvé",
+    "validation": "Erreur de validation",
+    "server": "Erreur du serveur",
+    "timeout": "Délai d'attente dépassé"
+  },
+  "success": {
+    "bookingCreated": "Réservation créée avec succès",
+    "bookingUpdated": "Réservation mise à jour avec succès",
+    "bookingCancelled": "Réservation annulée avec succès",
+    "paymentSuccessful": "Paiement réussi",
+    "profileUpdated": "Profil mis à jour avec succès",
+    "serviceAdded": "Service ajouté avec succès",
+    "serviceUpdated": "Service mis à jour avec succès",
+    "serviceDeleted": "Service supprimé avec succès"
+  }
+}
